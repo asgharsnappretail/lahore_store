@@ -1,0 +1,8 @@
+{
+    "rewrites": [
+      {
+        "source": "/cam2/:path*",
+        "destination": "https://fritter-uncolored-stability.ngrok-free.dev/cam2/:path*"
+      }
+    ]
+  }
